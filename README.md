@@ -1,13 +1,13 @@
 ## Question
 
-NumPy convolution and CIFAR-10 CNN
+Residual connections, fine-tuning and Grad-CAM
 
-Implements valid/padded convolution and max pooling with NumPy, investigates kernel size, padding and stride, inspects a Hugging Face dataset card and loads CIFAR-10 for CNN classification.
+Compares plain and residual convolution blocks with batch normalization and augmentation. Evaluates pretrained MobileNetV3-small as a frozen feature extractor versus partial fine-tuning, and saves feature-map and Grad-CAM plots.
 
 ## Output
 
-![Program 2 Jupyter run screenshot](output.png)
+![Program 3 Jupyter run screenshot](output.png)
 
-![Program 2 Jupyter plot screenshot](plot_output.png)
+![Program 3 Jupyter plot screenshot](plot_output.png)
 
-[Convolution, pooling and CNN accuracy](cifar10_results.png)
+[Frozen feature map and Grad-CAM](frozen_feature_gradcam.png) · [Fine-tuned feature map and Grad-CAM](partial_feature_gradcam.png) · [Model comparison](cifar10_model_comparison.png)
