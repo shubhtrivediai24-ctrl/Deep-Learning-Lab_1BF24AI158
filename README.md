@@ -1,13 +1,13 @@
 ## Question
 
-Residual connections, fine-tuning and Grad-CAM
+Multi-kernel 1D CNN for AG News
 
-Compares plain and residual convolution blocks with batch normalization and augmentation. Evaluates pretrained MobileNetV3-small as a frozen feature extractor versus partial fine-tuning, and saves feature-map and Grad-CAM plots.
+Compares a mean-pooled embedding classifier, multi-kernel convolution with sizes 3/5/7, and a gated-convolution extension. Evaluation on clean and misspelled text is an ablation of the extension.
 
 ## Output
 
-![Program 3 Jupyter run screenshot](output.png)
+![Program 4 Jupyter run screenshot](output.png)
 
-![Program 3 Jupyter plot screenshot](plot_output.png)
+![Program 4 Jupyter plot screenshot](plot_output.png)
 
-[Frozen feature map and Grad-CAM](frozen_feature_gradcam.png) · [Fine-tuned feature map and Grad-CAM](partial_feature_gradcam.png) · [Model comparison](cifar10_model_comparison.png)
+[Accuracy with and without typos](ag_news_accuracy.png)
